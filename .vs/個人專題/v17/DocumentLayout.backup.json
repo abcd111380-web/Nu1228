@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|c:\\users\\user\\desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\stylehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|solutionrelative:\u500B\u4EBA\u5C08\u984C\\stylehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|c:\\users\\user\\desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\themecolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|solutionrelative:\u500B\u4EBA\u5C08\u984C\\themecolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|c:\\users\\user\\desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\frm\u767B\u5165.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|solutionrelative:\u500B\u4EBA\u5C08\u984C\\frm\u767B\u5165.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|c:\\users\\user\\desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\frm\u767B\u5165.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|solutionrelative:\u500B\u4EBA\u5C08\u984C\\frm\u767B\u5165.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7933FA-0C9F-4456-BC95-E40FC2A9E865}|\u500B\u4EBA\u5C08\u984C\\\u500B\u4EBA\u5C08\u984C.csproj|solutionrelative:\u500B\u4EBA\u5C08\u984C\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StyleHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\StyleHelper.cs",
+              "RelativeDocumentMoniker": "\u500B\u4EBA\u5C08\u984C\\StyleHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\StyleHelper.cs",
+              "RelativeToolTip": "\u500B\u4EBA\u5C08\u984C\\StyleHelper.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:51:41.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThemeColor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\ThemeColor.cs",
+              "RelativeDocumentMoniker": "\u500B\u4EBA\u5C08\u984C\\ThemeColor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\ThemeColor.cs",
+              "RelativeToolTip": "\u500B\u4EBA\u5C08\u984C\\ThemeColor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:48:07.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm\u767B\u5165.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "RelativeDocumentMoniker": "\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "RelativeToolTip": "\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAwwLgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:13:11.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm\u767B\u5165.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "RelativeDocumentMoniker": "\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "\u500B\u4EBA\u5C08\u984C\\Frm\u767B\u5165.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T09:54:47.651Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Program.cs",
+              "RelativeDocumentMoniker": "\u500B\u4EBA\u5C08\u984C\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u500B\u4EBA\u5C08\u984C1227\\\u500B\u4EBA\u5C08\u984C\\Program.cs",
+              "RelativeToolTip": "\u500B\u4EBA\u5C08\u984C\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:17:20.672Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
